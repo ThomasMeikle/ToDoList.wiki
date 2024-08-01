@@ -1,0 +1,1 @@
+Created functional code through trials and errors, the last step checking all its functions to meet the criteria
