@@ -1,0 +1,1 @@
+Making it so the URL link cant access someone else account account, for example adding /thomas 
